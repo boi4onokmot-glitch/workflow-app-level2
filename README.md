@@ -37,11 +37,13 @@ npm run dev        # http://localhost:3000 — серверные API досту
 ## Сборка для GitHub Pages (static)
 
 ```bash
-$env:NUXT_APP_BASE_URL = "/workflow-app/"
+$env:NUXT_APP_BASE_URL = "/workflow-app-level2/"
 $env:NUXT_PUBLIC_API_MODE = "static"   # клиент использует локальные данные вместо /api
 npm run generate                        # статика в .output/public
 # опубликовать содержимое .output/public на ветке gh-pages
 ```
+
+Сайт: https://boi4onokmot-glitch.github.io/workflow-app-level2/
 
 В static-режиме (`NUXT_PUBLIC_API_MODE=static`) клиент не ходит в `/api/...` (их нет на статическом
 хостинге), а использует те же данные и логику фильтрации из `shared/` — интерфейс остаётся
